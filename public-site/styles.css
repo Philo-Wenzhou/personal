@@ -1,6 +1,6 @@
 :root {
-  --bg: #f4efe6;
-  --paper: rgba(255, 251, 245, 0.84);
+  --bg: #f7f4ee;
+  --paper: rgba(255, 255, 255, 0.78);
   --paper-strong: #fff9f0;
   --ink: #1f2522;
   --muted: #5d665f;
@@ -9,7 +9,7 @@
   --accent-deep: #8f2d15;
   --accent-soft: #f0d2bf;
   --forest: #1f5f4a;
-  --shadow: 0 20px 60px rgba(49, 34, 20, 0.12);
+  --shadow: 0 10px 30px rgba(35, 27, 20, 0.06);
   --radius-xl: 28px;
   --radius-lg: 22px;
   --radius-md: 16px;
@@ -29,9 +29,8 @@ body {
   font-family: "Manrope", sans-serif;
   color: var(--ink);
   background:
-    radial-gradient(circle at top left, rgba(197, 82, 45, 0.16), transparent 28%),
-    radial-gradient(circle at 85% 15%, rgba(31, 95, 74, 0.14), transparent 24%),
-    linear-gradient(180deg, #f6f0e6 0%, #efe6d8 100%);
+    linear-gradient(90deg, rgba(41, 88, 71, 0.04) 0, rgba(41, 88, 71, 0.04) 22%, transparent 22%, transparent 100%),
+    linear-gradient(180deg, #fbf8f2 0%, #f5f1ea 100%);
   min-height: 100vh;
   font-size: 15px;
 }
@@ -41,11 +40,7 @@ body::before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.5), transparent 85%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.4), transparent 30%);
 }
 
 .site-shell {
@@ -147,12 +142,12 @@ body::before {
 
 .section {
   margin-top: 34px;
-  padding: 38px;
-  border-radius: var(--radius-xl);
-  background: var(--paper);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  box-shadow: var(--shadow);
-  backdrop-filter: blur(8px);
+  padding: 8px 0 26px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
 }
 
 .hero {
@@ -198,21 +193,21 @@ h3 {
 
 h1 {
   margin-top: 12px;
-  font-size: clamp(2.6rem, 5vw, 4rem);
+  font-size: clamp(2.15rem, 4vw, 3.2rem);
   max-width: 12ch;
 }
 
 h2 {
-  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
 }
 
 h3 {
-  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  font-size: clamp(1.02rem, 1.6vw, 1.35rem);
 }
 
 p {
   color: var(--muted);
-  line-height: 1.64;
+  line-height: 1.58;
 }
 
 .hero-lead {
@@ -247,10 +242,10 @@ p {
 .profile-panel,
 .works-intro,
 .work-card {
-  border-radius: 22px;
-  background: rgba(255, 251, 245, 0.82);
-  border: 1px solid rgba(255, 255, 255, 0.74);
-  box-shadow: var(--shadow);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(29, 35, 33, 0.06);
+  box-shadow: none;
 }
 
 .profile-card {
@@ -317,7 +312,7 @@ p {
 .works-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
 }
 
 .work-card {
@@ -325,19 +320,19 @@ p {
   text-decoration: none;
   display: grid;
   gap: 12px;
-  min-height: 190px;
+  min-height: 164px;
   transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
 }
 
 .work-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(31, 95, 74, 0.2);
-  background: rgba(255, 255, 255, 0.92);
+  transform: translateY(-2px);
+  border-color: rgba(41, 88, 71, 0.16);
+  background: rgba(255, 255, 255, 0.8);
 }
 
 .work-card-feature {
   grid-column: span 2;
-  background: linear-gradient(145deg, rgba(31, 95, 74, 0.9), rgba(16, 44, 54, 0.92));
+  background: linear-gradient(145deg, rgba(41, 88, 71, 0.9), rgba(30, 49, 43, 0.92));
 }
 
 .work-card-feature h3,
@@ -687,7 +682,9 @@ p {
 .project-overview-card,
 .stat-card,
 .project-card {
-  background: rgba(255, 255, 255, 0.68);
+  background: rgba(255, 255, 255, 0.46);
+  border: 1px solid rgba(29, 35, 33, 0.06);
+  border-radius: var(--radius-lg);
 }
 
 .refined-project-grid {
@@ -697,15 +694,14 @@ p {
 .project-card {
   padding: 22px;
   border-radius: var(--radius-lg);
-  border: 1px solid rgba(255, 255, 255, 0.74);
-  box-shadow: var(--shadow);
+  box-shadow: none;
   display: grid;
   gap: 14px;
 }
 
 .project-card-feature {
   grid-column: span 2;
-  background: linear-gradient(145deg, rgba(31, 95, 74, 0.92), rgba(16, 44, 54, 0.95));
+  background: linear-gradient(145deg, rgba(41, 88, 71, 0.92), rgba(30, 49, 43, 0.95));
 }
 
 .project-card-feature h3,
@@ -752,9 +748,9 @@ p {
 }
 
 .doc-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(197, 82, 45, 0.34);
-  background: rgba(255, 252, 247, 0.92);
+  transform: translateY(-2px);
+  border-color: rgba(41, 88, 71, 0.14);
+  background: rgba(255, 255, 255, 0.7);
 }
 
 .doc-label {

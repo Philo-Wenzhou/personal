@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="home">
-  <div class="site-shell">
+  <div class="site-shell site-shell-portfolio">
     <header class="topbar">
       <a class="brand" href="index.html">
         <span class="brand-mark">WY</span>
@@ -37,112 +37,105 @@
       </nav>
     </header>
 
-    <main>
-      <section class="hero section portal-hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Portal interface | isolated public site</p>
-          <h1>A research IO homepage for projects, notes, and public-facing work.</h1>
-          <p class="hero-lead">
-            This homepage is the public entry point to my academic and technical work. It connects
-            <strong>personal introduction</strong>, <strong>research projects</strong>,
-            <strong>public note streams</strong>, and <strong>request-based materials</strong>
-            while keeping confidential files outside the published site.
+    <main class="portfolio-layout">
+      <aside class="profile-column">
+        <section class="profile-card">
+          <img class="profile-image" src="assets/portrait.jpg" alt="Portrait of Wenxing Yi">
+          <div class="profile-body">
+            <p class="eyebrow">Profile</p>
+            <h1 class="profile-name">Wenxing Yi</h1>
+            <p class="profile-role">Wildfire Modelling | Risk Evaluation | Early Warning</p>
+            <p class="profile-summary">
+              Ecology-trained researcher and wildfire algorithm engineer focused on dead fuel moisture,
+              fire danger logic, fire spread validation, and decision support systems.
+            </p>
+          </div>
+        </section>
+
+        <section class="profile-panel">
+          <p class="card-kicker">Current Focus</p>
+          <ul class="bullet-list compact-list">
+            <li>Dead fuel moisture modelling and localisation</li>
+            <li>Climate-adapted wildfire risk grading</li>
+            <li>Fire spread reconstruction and validation</li>
+            <li>Remote sensing support workflows</li>
+          </ul>
+        </section>
+
+        <section class="profile-panel">
+          <p class="card-kicker">Contact</p>
+          <div class="contact-stack">
+            <a href="mailto:yiwenxing21@mails.ucas.ac.cn">yiwenxing21@mails.ucas.ac.cn</a>
+            <a href="mailto:philoyiwenxing@163.com">philoyiwenxing@163.com</a>
+            <a href="https://github.com/Philo-Wenzhou" target="_blank" rel="noreferrer">GitHub Profile</a>
+          </div>
+        </section>
+      </aside>
+
+      <section class="works-column">
+        <section class="works-intro">
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="works-title">Research, notes, and public-facing modules</h2>
+          <p class="works-lead">
+            The left side gives a compact profile. The right side works as a portfolio board, with direct
+            access to projects, notes, background information, and request-based materials.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="projects.html">Open Projects</a>
-            <a class="button button-secondary" href="notes.html">Open Notes</a>
-            <a class="button button-ghost" href="about.html">Open About</a>
-          </div>
-          <dl class="hero-metrics">
-            <div><dt>Theme</dt><dd>Wildfire modelling and early warning</dd></div>
-            <div><dt>Mode</dt><dd>Public portal with isolated documents</dd></div>
-            <div><dt>Links</dt><dd>About, projects, notes, materials</dd></div>
-          </dl>
-        </div>
-        <aside class="hero-card">
-          <img src="assets/portrait.jpg" alt="Portrait of Wenxing Yi">
-          <div class="hero-card-body">
-            <p class="card-kicker">Current focus</p>
-            <h2>Fuel-state modelling, risk evaluation, and decision support</h2>
-            <ul class="bullet-list">
-              <li>Dead fuel moisture modelling and localisation</li>
-              <li>Wildfire risk grading and warning logic</li>
-              <li>Remote sensing based validation and support products</li>
-            </ul>
-          </div>
-        </aside>
-      </section>
+        </section>
 
-      <section class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Portal map</p>
-          <h2>Choose an interface</h2>
-          <p>Each card acts as a module entry and points only to public-safe pages inside this isolated site.</p>
-        </div>
-        <div class="portal-grid">
-          <a class="portal-card portal-card-large" href="about.html">
-            <span class="doc-label">01</span>
-            <h3>About Me</h3>
-            <p>Personal introduction, background, research interests, and contact overview.</p>
-            <span class="portal-link">Enter about interface</span>
+        <section class="works-grid">
+          <a class="work-card work-card-feature" href="projects.html">
+            <span class="doc-label">Projects</span>
+            <h3>Wildfire project portfolio</h3>
+            <p>Detailed pages for risk modelling, DFMC localisation, fire spread reconstruction, and remote sensing support.</p>
+            <span class="portal-link">View project pages</span>
           </a>
-          <a class="portal-card" href="projects.html">
-            <span class="doc-label">02</span>
-            <h3>Projects</h3>
-            <p>Wildfire modelling, fuel moisture, fire spread validation, and operational systems.</p>
-            <span class="portal-link">Enter projects interface</span>
-          </a>
-          <a class="portal-card" href="notes.html">
-            <span class="doc-label">03</span>
-            <h3>Notes</h3>
-            <p>Public summaries of reading streams, methods logs, and idea directions.</p>
-            <span class="portal-link">Enter notes interface</span>
-          </a>
-          <a class="portal-card" href="materials.html">
-            <span class="doc-label">04</span>
-            <h3>Materials</h3>
-            <p>Safe inventory of materials and request-based access information.</p>
-            <span class="portal-link">Enter materials interface</span>
-          </a>
-        </div>
-      </section>
 
-      <section class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Quick access</p>
-          <h2>Fast links for collaboration and public sharing</h2>
-        </div>
-        <div class="quick-grid">
-          <a class="panel quick-card" href="mailto:yiwenxing21@mails.ucas.ac.cn">
-            <p class="card-kicker">Email</p>
-            <h3>Primary contact</h3>
-            <p>Reach me directly for collaboration, research discussion, and selected document requests.</p>
+          <a class="work-card" href="about.html">
+            <span class="doc-label">About</span>
+            <h3>Background and research path</h3>
+            <p>Education, academic background, research direction, and domain positioning.</p>
+            <span class="portal-link">Open about page</span>
           </a>
-          <a class="panel quick-card" href="https://github.com/Philo-Wenzhou" target="_blank" rel="noreferrer">
-            <p class="card-kicker">GitHub</p>
-            <h3>Code and development side</h3>
-            <p>Use this as the external development endpoint connected to the portal.</p>
+
+          <a class="work-card" href="notes.html">
+            <span class="doc-label">Notes</span>
+            <h3>Public notes hub</h3>
+            <p>Public-safe reading streams, methods summaries, and idea directions without exposing private files.</p>
+            <span class="portal-link">Open notes page</span>
           </a>
-          <a class="panel quick-card" href="materials.html">
-            <p class="card-kicker">Materials</p>
-            <h3>Request-based document access</h3>
-            <p>This public site does not expose confidential files directly.</p>
+
+          <a class="work-card" href="materials.html">
+            <span class="doc-label">Materials</span>
+            <h3>Request-based materials access</h3>
+            <p>Safe inventory of materials and direct contact route for selected documents.</p>
+            <span class="portal-link">Open materials page</span>
           </a>
-        </div>
+
+          <a class="work-card" href="project-dfmc.html">
+            <span class="doc-label">Featured</span>
+            <h3>DFMC localisation</h3>
+            <p>Process-based dead fuel moisture modelling linked to field observations and multiple timelag classes.</p>
+            <span class="portal-link">Read featured project</span>
+          </a>
+
+          <a class="work-card" href="project-risk-modelling.html">
+            <span class="doc-label">Featured</span>
+            <h3>Risk grading systems</h3>
+            <p>Warning-ready wildfire risk logic designed for operational use and decision support.</p>
+            <span class="portal-link">Read featured project</span>
+          </a>
+        </section>
       </section>
     </main>
 
-    <footer id="contact" class="footer">
+    <footer id="contact" class="footer footer-compact">
       <div>
         <p class="eyebrow">Contact</p>
         <h2>Wenxing Yi</h2>
-        <p>Wildfire modelling, ecological analysis, and hazard early warning enquiries.</p>
       </div>
       <div class="footer-links">
         <a href="mailto:yiwenxing21@mails.ucas.ac.cn">yiwenxing21@mails.ucas.ac.cn</a>
-        <a href="mailto:philoyiwenxing@163.com">philoyiwenxing@163.com</a>
         <a href="https://github.com/Philo-Wenzhou" target="_blank" rel="noreferrer">github.com/Philo-Wenzhou</a>
-        <a href="index.html">Back to home</a>
       </div>
     </footer>
   </div>

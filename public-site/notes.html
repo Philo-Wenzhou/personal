@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes | Wenxing Yi Research IO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="notes">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">WY</span><span class="brand-copy"><strong>Wenxing Yi</strong><span>Research IO Public Portal</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="projects.html" data-nav="projects">Projects</a>
+        <a href="notes.html" data-nav="notes">Notes</a>
+        <a href="materials.html" data-nav="materials">Materials</a>
+        <a href="index.html#contact" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="section page-hero">
+        <p class="eyebrow">Notes interface</p>
+        <h1 class="page-title">Public note streams without raw files.</h1>
+        <p class="page-lead">This page summarizes note directions and reading streams without exposing markdown, notebooks, or confidential internal drafts.</p>
+      </section>
+      <section class="section">
+        <div class="notes-grid">
+          <article class="panel"><p class="card-kicker">Category 01</p><h2>Reading notes</h2><p>Paper summaries, wildfire literature, fuel moisture papers, and review notes.</p><p class="note-status">Public summary only. Full annotations are isolated offline.</p></article>
+          <article class="panel"><p class="card-kicker">Category 02</p><h2>Methods notes</h2><p>Model assumptions, code logic, remote sensing workflows, and validation metrics.</p><p class="note-status">Technical working files are not exposed here.</p></article>
+          <article class="panel"><p class="card-kicker">Category 03</p><h2>Project logs</h2><p>Progress tracking, experiment updates, and current technical questions.</p><p class="note-status">Only sanitized project snapshots belong on the public portal.</p></article>
+          <article class="panel"><p class="card-kicker">Category 04</p><h2>Field and idea notes</h2><p>Early concepts, field observations, future directions, and cross-domain ideas.</p><p class="note-status">Private drafts and note sources remain separated from this site.</p></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

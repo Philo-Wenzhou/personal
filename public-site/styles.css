@@ -628,6 +628,102 @@ p {
   gap: 18px;
 }
 
+.about-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.about-side,
+.about-main {
+  display: grid;
+  gap: 18px;
+}
+
+.info-panel {
+  align-self: start;
+}
+
+.narrative-panel p + p {
+  margin-top: 12px;
+}
+
+.feature-grid,
+.project-overview,
+.refined-project-grid,
+.case-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.feature-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tag-cloud,
+.mini-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-cloud span,
+.mini-tags span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(31, 95, 74, 0.08);
+  color: var(--forest);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.project-overview {
+  grid-template-columns: 1.2fr 1fr 1fr;
+}
+
+.project-overview-card,
+.stat-card,
+.project-card {
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.refined-project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card {
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.74);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 14px;
+}
+
+.project-card-feature {
+  grid-column: span 2;
+  background: linear-gradient(145deg, rgba(31, 95, 74, 0.92), rgba(16, 44, 54, 0.95));
+}
+
+.project-card-feature h3,
+.project-card-feature p,
+.project-card-feature .doc-label,
+.project-card-feature .text-link {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.project-card-top {
+  display: grid;
+  gap: 8px;
+}
+
+.case-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .outputs-grid {
   grid-template-columns: minmax(280px, 0.95fr) minmax(280px, 1.05fr);
 }
@@ -728,7 +824,12 @@ p {
   .portal-grid,
   .quick-grid,
   .notes-grid,
-  .two-column-layout {
+  .two-column-layout,
+  .about-layout,
+  .feature-grid,
+  .project-overview,
+  .refined-project-grid,
+  .case-grid {
     grid-template-columns: 1fr;
   }
 
@@ -741,6 +842,10 @@ p {
   }
 
   .work-card-feature {
+    grid-column: span 1;
+  }
+
+  .project-card-feature {
     grid-column: span 1;
   }
 

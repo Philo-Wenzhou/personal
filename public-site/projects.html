@@ -12,7 +12,13 @@
 <body data-page="projects">
   <div class="site-shell">
     <header class="topbar">
-      <a class="brand" href="index.html"><span class="brand-mark">WY</span><span class="brand-copy"><strong>Wenxing Yi</strong><span>Research IO Public Portal</span></span></a>
+      <a class="brand" href="index.html">
+        <span class="brand-mark">WY</span>
+        <span class="brand-copy">
+          <strong>Wenxing Yi</strong>
+          <span>Research IO Public Portal</span>
+        </span>
+      </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <a href="index.html" data-nav="home">Home</a>
@@ -23,18 +29,103 @@
         <a href="index.html#contact" data-nav="contact">Contact</a>
       </nav>
     </header>
+
     <main>
       <section class="section page-hero">
-        <p class="eyebrow">Projects interface</p>
-        <h1 class="page-title">Wildfire, fuel-state, and remote-sensing project map.</h1>
-        <p class="page-lead">Each project now has a dedicated public detail page. Confidential documents stay outside the published site.</p>
+        <p class="eyebrow">Projects</p>
+        <h1 class="page-title">A portfolio of wildfire modelling and operational research work.</h1>
+        <p class="page-lead">
+          These projects sit around one shared question: how can physical modelling, environmental data,
+          and validation workflows produce outputs that remain useful in real decision settings?
+        </p>
       </section>
+
+      <section class="section project-overview">
+        <article class="panel project-overview-card">
+          <p class="card-kicker">Scope</p>
+          <h2>What ties these projects together</h2>
+          <p>
+            Across all four projects, my role has centered on linking scientific logic with operational use:
+            fuel-state estimation, warning interpretation, spread behaviour reconstruction, and support
+            products for monitoring and validation.
+          </p>
+        </article>
+        <article class="panel stat-card">
+          <p class="card-kicker">Theme</p>
+          <h3>Fuel-state and warning</h3>
+          <p>Models designed to improve reliability in wildfire risk evaluation and decision support.</p>
+        </article>
+        <article class="panel stat-card">
+          <p class="card-kicker">Validation</p>
+          <h3>Remote sensing and observations</h3>
+          <p>Workflows grounded in field measurements, fire perimeters, burn scars, and observed conditions.</p>
+        </article>
+      </section>
+
       <section class="section">
-        <div class="project-grid">
-          <article class="panel"><p class="card-kicker">Project 01</p><h2>Climate-adapted wildfire risk modelling</h2><p>Built grading logic aligned with Chinese national forest-fire standards and translated risk levels into warning-ready outputs.</p><a class="text-link" href="project-risk-modelling.html">Open project page</a></article>
-          <article class="panel"><p class="card-kicker">Project 02</p><h2>Fuel-moisture localisation and validation</h2><p>Connected field sensor observations with process-based Nelson modelling across multiple timelag classes.</p><a class="text-link" href="project-dfmc.html">Open project page</a></article>
-          <article class="panel"><p class="card-kicker">Project 03</p><h2>Fire spread reconstruction</h2><p>Reconstructed historical wildfire events with meteorological forcing, vegetation, terrain, and perimeter comparison.</p><a class="text-link" href="project-fire-spread.html">Open project page</a></article>
-          <article class="panel"><p class="card-kicker">Project 04</p><h2>Remote sensing support products</h2><p>Developed snow identification, cloud screening, abnormal hotspot detection, and post-fire indicators.</p><a class="text-link" href="project-remote-sensing.html">Open project page</a></article>
+        <div class="section-heading">
+          <p class="eyebrow">Selected projects</p>
+          <h2>Featured work</h2>
+        </div>
+        <div class="refined-project-grid">
+          <article class="project-card project-card-feature">
+            <div class="project-card-top">
+              <span class="doc-label">Featured</span>
+              <h3>Fuel-moisture localisation and validation</h3>
+            </div>
+            <p>
+              Built workflows connecting field observations and process-based Nelson modelling across
+              multiple timelag classes, with emphasis on localisation and transferability.
+            </p>
+            <div class="mini-tags">
+              <span>DFMC</span>
+              <span>Nelson model</span>
+              <span>Field validation</span>
+            </div>
+            <a class="text-link" href="project-dfmc.html">Open case study</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="doc-label">Project 01</span>
+              <h3>Climate-adapted wildfire risk modelling</h3>
+            </div>
+            <p>Built risk grading logic aligned with standards and translated model output into warning-ready decisions.</p>
+            <div class="mini-tags">
+              <span>Risk grading</span>
+              <span>Warning logic</span>
+              <span>Operations</span>
+            </div>
+            <a class="text-link" href="project-risk-modelling.html">Open case study</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="doc-label">Project 03</span>
+              <h3>Fire spread reconstruction</h3>
+            </div>
+            <p>Reconstructed wildfire events and compared simulated spread against remote-sensing-derived fire extent.</p>
+            <div class="mini-tags">
+              <span>Fire spread</span>
+              <span>Perimeter comparison</span>
+              <span>Validation</span>
+            </div>
+            <a class="text-link" href="project-fire-spread.html">Open case study</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="doc-label">Project 04</span>
+              <h3>Remote sensing support products</h3>
+            </div>
+            <p>Developed support layers for snow identification, cloud screening, hotspot logic, and post-fire indicators.</p>
+            <div class="mini-tags">
+              <span>FY-4B</span>
+              <span>MODIS</span>
+              <span>GF imagery</span>
+            </div>
+            <a class="text-link" href="project-remote-sensing.html">Open case study</a>
+          </article>
         </div>
       </section>
     </main>
